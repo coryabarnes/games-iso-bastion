@@ -1,0 +1,19 @@
+# Iso Bastion
+
+Isometric tower defense with nine towers, five themes and boss waves
+
+A browser game in a single HTML file. It needs no install and no internet connection.
+
+## Play
+
+1. Download this repo (**Code → Download ZIP**) and unzip it, or clone it.
+2. Open `iso-bastion/index.html` in Firefox or Chrome.
+
+Keep `three.min.js` next to the `iso-bastion` folder: the game loads it from there.
+
+To add it to Game Vibes on Omarchy, copy the `iso-bastion` folder into `~/Games/vibes/`.
+
+## Credits
+
+- Made with Game Vibes on [Omarchy](https://omarchy.org).
+- [three.js](https://threejs.org) 0.180.0, MIT license (`three.min.js`).
